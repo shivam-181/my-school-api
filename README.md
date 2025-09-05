@@ -1,4 +1,4 @@
-# School Management API
+# My School API (Internship Assignment)
 
 This is a Node.js application that provides APIs for managing school data. It allows users to add new schools and retrieve a list of schools sorted by proximity to a user-specified location.
 
@@ -56,7 +56,7 @@ This is a Node.js application that provides APIs for managing school data. It al
 2.  **Navigate to the project directory:**
 
     ```bash
-    cd school-management-api
+    cd my-school-api
     ```
 
 3.  **Install the dependencies:**
